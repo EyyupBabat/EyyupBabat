@@ -8,9 +8,11 @@ En çok, bilgisayarda yerel çalışan ve hesap ya da abonelik istemeyen program
 
 <br>
 
-### Öne çıkan proje
+### Öne çıkan projeler
 
 <a href="https://github.com/EyyupReis/MultiTool"><img alt="MultiTool: indirme yöneticisi ve çevrimdışı transkripsiyon aracı. Python, FastAPI, JavaScript, Whisper" src="assets/multitool-kart.svg" width="100%"></a>
+
+<a href="https://github.com/EyyupReis/OlayAni"><img alt="Olay Anı: Kick chat'inin patladığı anı yakalayıp Short'a dönüştüren masaüstü programı. Python, Qt, FFmpeg, Whisper" src="assets/olayani-kart.svg" width="100%"></a>
 
 <br>
 
