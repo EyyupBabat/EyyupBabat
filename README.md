@@ -34,8 +34,8 @@ Aklıma bir fikir geldiğinde yapay zekâyla birlikte yazıyor, gerçekten çal�
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/teknoloji-light.svg">
-  <img alt="Python, FastAPI, JavaScript, TypeScript, React, Tailwind CSS, PHP, Laravel, HTML, CSS, Git, Arch Linux" src="assets/teknoloji-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/araclar-light.svg">
+  <img alt="Python, FastAPI, JavaScript, TypeScript, React, Tailwind CSS, PHP, Laravel, HTML, CSS, Git" src="assets/araclar-dark.svg">
 </picture>
 </p>
 
