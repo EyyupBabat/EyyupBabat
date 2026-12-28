@@ -1,5 +1,5 @@
-"""En çok konuşulan diller ve selamlaşmaları.
-Sıra: Nationalencyklopedin ilk 100 + sonraki büyük diller; selamlar: Wiktionary.
+"""Diller ve selamlaşmaları.
+İlk 100: Nationalencyklopedin sırası + sonraki büyük diller; selamlar Wiktionary. Sonrası: dünyanın geri kalanından ekler.
 Kendine ait, doğrulanabilir bir selamı bulunamayan diller atlanıp sıradaki alındı."""
 A="NotoSansArabic"; D="NotoSansDevanagari"; B="NotoSansBengali"; S="NotoSansSC"; L="NotoSans"
 DILLER=[("Mandarin","你好",S),("İspanyolca","¡Hola!",L),("İngilizce","Hello",L),("Hintçe","नमस्ते",D),("Arapça","مرحبا",A),
@@ -22,4 +22,19 @@ DILLER=[("Mandarin","你好",S),("İspanyolca","¡Hola!",L),("İngilizce","Hello
 ("Slovakça","Dobrý deň",L),("Tatarca","Сәлам",L),("Ermenice","Բարև","NotoSansArmenian"),("Gürcüce","გამარჯობა","NotoSansGeorgian"),("Arnavutça","Përshëndetje",L),
 ("Laoca","ສະບາຍດີ","NotoSansLao"),("Kırgızca","Салам",L),("Tacikçe","Салом",L),("Tsvana","Dumela",L),("Tigrinya","ሰላም","NotoSansEthiopic"),
 ("Bambara","I ni ce",L),("Santali","ᱡᱚᱦᱟᱨ","NotoSansOlChiki"),("Moğolca","Сайн уу",L),("Litvanca","Labas",L),("Tibetçe","བཀྲ་ཤིས་བདེ་ལེགས","NotoSerifTibetan")]
-assert len(DILLER)==100 and len({d[0] for d in DILLER})==100, len(DILLER)
+DILLER+=[("Soranî Kürtçesi","سڵاو",A),("Estonca","Tere",L),("Letonca","Sveiki",L),("İzlandaca","Halló",L),("İrlandaca","Dia dhuit",L),
+("Galce","Shwmae",L),("İskoç Galcesi","Halò",L),("Baskça","Kaixo",L),("Galiçyaca","Ola",L),("Maltaca","Bonġu",L),
+("Lüksemburgca","Moien",L),("Slovence","Živjo",L),("Makedonca","Здраво",L),("Esperanto","Saluton",L),("Latince","Salve",L),
+("Hawaii dili","Aloha",L),("Maori","Kia ora",L),("Samoaca","Talofa",L),("Tongaca","Mālō e lelei",L),("Fijice","Bula",L),
+("Tahitice","Ia ora na",L),("Çamorro","Håfa adai",L),("Palauca","Alii",L),("Marshallca","Iakwe",L),("Kiribatice","Mauri",L),
+("Tok Pisin","Gude",L),("Papiamento","Bon dia",L),("Jamaika Patois","Wah gwaan",L),("Navaho","Yá'át'ééh",L),("Çerokice","ᎣᏏᏲ","NotoSansCherokee"),
+("Grönlandca","Aluu",L),("Guarani","Mba'éichapa",L),("Aymara","Kamisaraki",L),("Mapudungun","Mari mari",L),("Nahuatl","Niltze",L),
+("Volofça","Na nga def",L),("Fulanice","A jaraama",L),("Lingala","Mbote",L),("Kikuyu","Wĩ mwega",L),("Ewe","Woezɔ",L),
+("Sotho","Lumela",L),("Ndebele","Salibonani",L),("Tsonga","Avuxeni",L),("Venda","Ndaa",L),("Berberice","ⴰⵣⵓⵍ","NotoSansTifinagh"),
+("Korsikaca","Bonghjornu",L),("Sicilyaca","Ciau",L),("Friulice","Mandi",L),("Oksitanca","Bonjorn",L),("Bretonca","Demat",L),
+("Kernevekçe","Dydh da",L),("Manca","Moghrey mie",L),("Faroece","Góðan dag",L),("Frizce","Goeie",L),("Romanşça","Allegra",L),
+("Aşağı Almanca","Moin",L),("Yidiş","שלום עליכם","NotoSansHebrew"),("Kuzey Samice","Bures",L),("Kaşupça","Witôj",L),("Yukarı Sorbca","Witaj",L),
+("Romanca","Sastipe",L),("Abhazca","Бзиа збаша",L),("Adigece","Фэсапщы",L),("Başkurtça","Һаумыһығыҙ",L),("Yakutça","Дорообо",L),
+("Çeçence","Салам",L),("Kırım Tatarcası","Selâm",L),("Sanskritçe","नमो नमः",D),("Mizo","Chibai",L),("Khasi","Khublei",L),
+("Balice","Om swastiastu",L),("Süryanice","ܫܠܡܐ","NotoSansSyriac"),("Dzongkha","སྐུ་གཟུགས་བཟང་པོ","NotoSerifTibetan"),("Hakka","你好",S),("Bislama","Halo",L)]
+assert len({d[0] for d in DILLER})==len(DILLER)

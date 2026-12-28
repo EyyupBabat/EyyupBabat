@@ -1,10 +1,10 @@
 # Açılış ekranının kaynağı
 
-`hero.py`, profildeki animasyonu tek bir SVG dosyası olarak üretir. Hareketlerin tamamı CSS ile yapılır;
+`hero.py`, isim ve 175 dilde selamdan oluşan animasyonu tek bir SVG dosyası olarak üretir. Hareketlerin tamamı CSS ile yapılır;
 yazılar yola çevrildiği için ziyaretçide o dilin fontu olmasa da doğru görünür.
 
 ```bash
-./calistir.sh hero.py ../assets/hero.svg
+./calistir.sh hero.py ../assets/merhaba.svg
 ./calistir.sh avatar.py ../assets/avatar.png
 ```
 
