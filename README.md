@@ -30,12 +30,12 @@ Aklıma bir fikir geldiğinde yapay zekâyla birlikte yazıyor, gerçekten çal�
 
 <br>
 
-## Kullandıklarım
+## Öğrendiğim ve kullandığım diller
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/araclar-light.svg">
-  <img alt="Python, FastAPI, JavaScript, TypeScript, React, Tailwind CSS, PHP, Laravel, HTML, CSS, Git" src="assets/araclar-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/diller-light.svg">
+  <img alt="Access, SQL Server, React, Python, C, C++, C#, HTML, CSS, JavaScript" src="assets/diller-dark.svg">
 </picture>
 </p>
 

@@ -11,4 +11,4 @@ yazılar yola çevrildiği için ziyaretçide o dilin fontu olmasa da doğru gö
 Gerekenler: `uv`, `/usr/share/fonts/noto` altında Noto fontları ve `fontlar/` klasöründe
 [Google Fonts](https://github.com/google/fonts)'tan `NotoSansSC.ttf`, `NotoSansKR.ttf`, `JetBrainsMono.ttf`.
 
-Diller ve selamlar `diller.py` içindedir. Teknoloji simgeleri: [skill-icons](https://github.com/tandpfun/skill-icons).
+Diller ve selamlar `diller.py` içindedir. Teknoloji simgeleri: [skill-icons](https://github.com/tandpfun/skill-icons), [devicon](https://github.com/devicons/devicon).
