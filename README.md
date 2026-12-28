@@ -1,4 +1,4 @@
-<img alt="Eyyüp Babat: kod karakterlerinden oluşan ismim, arkasında 175 dilde merhaba" src="assets/merhaba.svg" width="100%">
+<img alt="Eyyüp Babat: kod karakterlerinden oluşan ismim, arkasında 175 dilde merhaba" src="assets/merhaba-ince.svg" width="100%">
 
 <br>
 

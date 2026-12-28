@@ -4,7 +4,7 @@
 yazılar yola çevrildiği için ziyaretçide o dilin fontu olmasa da doğru görünür.
 
 ```bash
-./calistir.sh hero.py ../assets/merhaba.svg
+./calistir.sh hero.py ../assets/merhaba-ince.svg
 ./calistir.sh avatar.py ../assets/avatar.png
 ```
 

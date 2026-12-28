@@ -9,7 +9,7 @@ NOTO = "/usr/share/fonts/noto"
 def font(ad, wght=700):
     yol = f"{KOK}/fontlar/{ad}.ttf"
     if not os.path.exists(yol):
-        yol = next((f"{NOTO}/{ad}-{s}.ttf" for s in (("Bold", "Regular") if wght >= 600 else ("Regular",))
+        yol = next((f"{NOTO}/{ad}-{s}.ttf" for s in (("Medium", "Regular") if wght == 500 else ("SemiBold", "Bold") if wght == 600 else ("Bold", "Regular") if wght > 600 else ("Regular",))
                     if os.path.exists(f"{NOTO}/{ad}-{s}.ttf")), None)
         assert yol, ad
     face = hb.Face(hb.Blob.from_file_path(yol))
