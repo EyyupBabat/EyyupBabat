@@ -1,47 +1,22 @@
-<img alt="Eyyüp Babat: kod karakterlerinden oluşan ismim, arkasında 175 dilde merhaba" src="assets/merhaba-ince.svg" width="100%">
-
-<br>
-
-<h3 align="center">Merhaba, ben Eyyüp. Bilgisayar Programcılığı öğrencisiyim.</h3>
-
-<p align="center">
-Vibe coding yaparak <b>program</b>, <b>sistem</b> ve <b>skill</b> geliştirmeyi seviyorum.<br>
-Aklıma bir fikir geldiğinde yapay zekâyla birlikte yazıyor, gerçekten çalışana kadar bırakmıyorum.
-</p>
-
-<br>
-
-## Projelerim
-
-<a href="https://github.com/EyyupBabat/OlayAni"><img alt="Olay Anı: Kick chat'inin patladığı anı yakalayıp Short'a dönüştüren masaüstü programı. Python, Qt, FFmpeg, Whisper" src="assets/olayani-kart.svg" width="100%"></a>
-
-<p align="center">
-<a href="https://github.com/EyyupBabat/OlayAni/releases/latest"><b>İndir</b></a> · <a href="https://github.com/EyyupBabat/OlayAni">Kaynak kodu</a> · Windows ve Linux<br>
-<a href="https://github.com/cumakaya0000">Cuma Kaya</a> ile birlikte geliştirdik.
-</p>
-
-<br>
-
-<a href="https://github.com/EyyupBabat/MultiTool"><img alt="MultiTool: indirme yöneticisi ve çevrimdışı transkripsiyon aracı. Python, FastAPI, JavaScript, Whisper" src="assets/multitool-kart.svg" width="100%"></a>
-
-<p align="center">
-<a href="https://github.com/EyyupBabat/MultiTool#readme"><b>Kurulum</b></a> · <a href="https://github.com/EyyupBabat/MultiTool">Kaynak kodu</a> · Tarayıcı uzantısı dahil
-</p>
-
-<br>
-
-## Öğrendiğim ve kullandığım diller
-
-<p align="center">
+<h1>
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/diller-light.svg">
-  <img alt="Access, SQL Server, React, Python, C, C++, C#, HTML, CSS, JavaScript" src="assets/diller-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="assets/eyyup-babat-gunduz.svg">
+<img src="assets/eyyup-babat-gece.svg" width="100%" alt="Eyyüp Babat. Bilgisayar Programcılığı öğrencisi, Dilersen'in kurucusu">
 </picture>
-</p>
+</h1>
 
-<br>
+Masaüstü ve mobil uygulamalar geliştiriyorum. Yeni çalışmalarımı, kurucusu olduğum [**Dilersen**](https://github.com/dilersen) adı altında topluyorum. Geliştirme sürecinde yapay zekâ araçlarını etkin olarak kullanıyorum.
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EyyupBabat/EyyupBabat/output/github-snake.svg">
-  <img alt="Katkı grafiği animasyonu" src="https://raw.githubusercontent.com/EyyupBabat/EyyupBabat/output/github-snake-dark.svg" width="100%">
-</picture>
+## Projeler
+
+**[MultiTool](https://github.com/EyyupBabat/MultiTool)**  
+Çok bağlantılı indirme yöneticisi ve çevrimdışı transkripsiyon aracı. Python, FastAPI, JavaScript.
+
+**[Olay Anı](https://github.com/EyyupBabat/OlayAni)**  
+Canlı yayınlarda sohbetin yoğunlaştığı anları bulup kısa videoya dönüştüren masaüstü programı. Python, Qt, FFmpeg. [Cuma Kaya](https://github.com/cumakaya0000) ile birlikte geliştirildi.
+
+## Öğrendiğim ve kullandığım teknolojiler
+
+Python, C, C++, C#, JavaScript, React, HTML, CSS, SQL Server, Access
+
+Web: [dilersen.github.io](https://dilersen.github.io)
