@@ -28,20 +28,6 @@ Masaüstü ve Android için program geliştiriyorum. Fikirden arayüze, koddan k
 <p><b>Yayında.</b> Windows, Linux<br><sub>Python, Qt, FFmpeg, Whisper</sub></p>
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://dilersen.github.io/musicos.html"><img src="assets/kare-musicos.webp" width="100%" alt="MusicOS'un çalar ve ses ayarı ekranları"></a>
-<h3><a href="https://dilersen.github.io/musicos.html">MusicOS</a></h3>
-<p>Telefondaki şarkılar, canlı radyo ve podcast için müzik uygulaması. 50 dilde çalışır.</p>
-<p><b>Yayına hazırlanıyor.</b> Android<br><sub>Kotlin, Jetpack Compose, Media3, Room</sub></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://dilersen.github.io/kalsin.html"><img src="assets/kare-kalsin.webp" width="100%" alt="Kalsın'ın sohbetler ve mesaj ekranı"></a>
-<h3><a href="https://dilersen.github.io/kalsin.html">Kalsın</a></h3>
-<p>Silinen ve kaybolan mesajı bildirimden kaydeder. İnternet izni yoktur, kayıt telefonda kalır.</p>
-<p><b>Deneme aşamasında.</b> Android<br><sub>Kotlin, Jetpack Compose, Room</sub></p>
-</td>
-</tr>
 </table>
 
 ## Teknolojiler
