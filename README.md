@@ -1,57 +1,64 @@
 <h1>
 <picture>
-<source media="(prefers-color-scheme: light)" srcset="assets/eyyup-babat-gunduz.svg">
-<img src="assets/eyyup-babat-gece.svg" width="100%" alt="Eyyüp Babat. Bilgisayar Programcılığı öğrencisi, Dilersen'in kurucusu">
+<source media="(prefers-color-scheme: light)" srcset="assets/ad-gunduz.svg">
+<img src="assets/ad-gece.svg" width="100%" alt="Eyyüp Babat">
 </picture>
 </h1>
 
-Masaüstü ve mobil uygulamalar geliştiriyorum. Fikirden arayüze, koddan kurulum dosyasına kadar her aşamayla ilgileniyorum ve geliştirme sürecinde yapay zekâ araçlarını etkin olarak kullanıyorum.
+**Bilgisayar Programcılığı öğrencisi, [Dilersen](https://github.com/dilersen)'in kurucusu.**
 
-Yeni çalışmalarımı, kurucusu olduğum [**Dilersen**](https://github.com/dilersen) adı altında yayımlıyorum.
+Masaüstü ve Android için program geliştiriyorum. Fikirden arayüze, koddan kurulum dosyasına kadar her aşamayla ilgileniyorum. Geliştirirken yapay zekâ araçlarını da etkin olarak kullanıyorum.
 
-[**Dilersen'in sitesi**](https://dilersen.github.io) · [**Dilersen GitHub'da**](https://github.com/dilersen) · [**Bütün depolarım**](https://github.com/EyyupBabat?tab=repositories)
-
-<br>
+[Web sitesi](https://dilersen.github.io) · [Dilersen GitHub'da](https://github.com/dilersen) · [Depolar](https://github.com/EyyupBabat?tab=repositories)
 
 ## Projeler
 
-<a href="https://github.com/EyyupBabat/MultiTool"><img src="assets/multitool.webp" width="100%" alt="MultiTool: hızlı indirir, konuşmayı internete göndermeden yazıya döker"></a>
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/EyyupBabat/MultiTool"><img src="assets/kare-multitool.webp" width="100%" alt="MultiTool'un indirmeler ekranı"></a>
+<h3><a href="https://github.com/EyyupBabat/MultiTool">MultiTool</a></h3>
+<p>İndirme yöneticisi ve yazıya dökme aracı. Ses kaydını internete göndermeden metne çevirir.</p>
+<p><b>Yayında.</b> Linux; Windows otomatik testlerde denendi<br><sub>Python, FastAPI, JavaScript, faster-whisper</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/EyyupBabat/OlayAni"><img src="assets/kare-olay-ani.webp" width="100%" alt="Olay Anı'nın düzenleme ekranı"></a>
+<h3><a href="https://github.com/EyyupBabat/OlayAni">Olay Anı</a></h3>
+<p>Kick yayınında sohbetin hızlandığı anı bulur, dikey videoya hazırlar. <a href="https://github.com/cumakaya0000">Cuma Kaya</a> ile birlikte.</p>
+<p><b>Yayında.</b> Windows, Linux<br><sub>Python, Qt, FFmpeg, Whisper</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://dilersen.github.io/musicos.html"><img src="assets/kare-musicos.webp" width="100%" alt="MusicOS'un çalar ve ses ayarı ekranları"></a>
+<h3><a href="https://dilersen.github.io/musicos.html">MusicOS</a></h3>
+<p>Telefondaki şarkılar, canlı radyo ve podcast için müzik uygulaması. 50 dilde çalışır.</p>
+<p><b>Yayına hazırlanıyor.</b> Android<br><sub>Kotlin, Jetpack Compose, Media3, Room</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://dilersen.github.io/kalsin.html"><img src="assets/kare-kalsin.webp" width="100%" alt="Kalsın'ın sohbetler ve mesaj ekranı"></a>
+<h3><a href="https://dilersen.github.io/kalsin.html">Kalsın</a></h3>
+<p>Silinen ve kaybolan mesajı bildirimden kaydeder. İnternet izni yoktur, kayıt telefonda kalır.</p>
+<p><b>Deneme aşamasında.</b> Android<br><sub>Kotlin, Jetpack Compose, Room</sub></p>
+</td>
+</tr>
+</table>
 
-### [MultiTool](https://github.com/EyyupBabat/MultiTool)
-
-İndirme yöneticisi ve yazıya dökme aracı, tek programda. Dosyayı parçalara bölüp aynı anda indirir, kapatıp açsan da kaldığı yerden sürer. Ders ve toplantı kayıtlarını bilgisayarında yazıya çevirir. Hesap istemez, tarayıcı uzantısı da var.
-
-`Python` `FastAPI` `JavaScript` `faster-whisper`
-
-<br>
-
-<a href="https://github.com/EyyupBabat/OlayAni"><img src="assets/olay-ani.webp" width="100%" alt="Olay Anı: yayında sohbetin coştuğu anı bulur, kısa videoya hazırlar"></a>
-
-### [Olay Anı](https://github.com/EyyupBabat/OlayAni)
-
-Kick yayınlarında sohbetin birden hızlandığı anı yakalar, o kesiti alır ve dikey kısa videoya dönüştürmene yardım eder. Videoya son hâlini sen verirsin. [Cuma Kaya](https://github.com/cumakaya0000) ile birlikte geliştirdik.
-
-`Python` `Qt` `FFmpeg` `Whisper`
-
-<br>
-
-<a href="https://dilersen.github.io"><img src="assets/musicos.webp" width="100%" alt="MusicOS: şarkıların, canlı radyo ve podcast tek uygulamada"></a>
-
-### [MusicOS](https://dilersen.github.io)
-
-Dilersen'in Android için hazırladığım müzik uygulaması. Hesap istemez, renklerini ve ana sayfa düzenini kullanan seçer. Play Store'a hazırlanıyor.
-
-<br>
-
-## Öğrendiğim ve kullandığım teknolojiler
+## Teknolojiler
 
 | Alan | Teknolojiler |
 | :-- | :-- |
-| **Programlama** | Python, C, C++, C#, JavaScript |
-| **Web** | React, FastAPI, HTML, CSS |
-| **Veritabanı** | SQL Server, Access |
-| **Masaüstü ve medya** | Qt, FFmpeg |
+| **Projelerimde kullandığım** | Python, Kotlin, JavaScript, HTML, CSS |
+| **Arayüz ve sunucu** | Jetpack Compose, Qt, FastAPI |
+| **Ses, video ve veri** | FFmpeg, Media3, Whisper, Room |
+| **Öğrenmeyi sürdürdüğüm** | C, C++, C#, React, SQL Server, Access |
 
-## Bana ulaş
+## Nasıl çalışıyorum
 
-Bir projeyle ilgili soru, hata ya da öneri için o projenin **Issues** sayfasına yaz: [MultiTool](https://github.com/EyyupBabat/MultiTool/issues) · [Olay Anı](https://github.com/EyyupBabat/OlayAni/issues)
+- **Sınayarak.** MultiTool ve Olay Anı'nın testleri, depoya giden değişikliklerde GitHub Actions'ta kendiliğinden çalışır.
+- **Açık yazarak.** Denemediğim sistemi denenmiş göstermem, programın yapamadığını sayfasına yazarım.
+- **Veriyi yerinde tutarak.** Kayıtlar ve yapay zekâ işleri, mümkün olan her yerde kullananın kendi cihazında kalır.
+
+## İletişim
+
+Bir programla ilgili hata ve öneriler için: [MultiTool](https://github.com/EyyupBabat/MultiTool/issues), [Olay Anı](https://github.com/EyyupBabat/OlayAni/issues). Diğer konular için: [Dilekleriniz](https://dilersen.github.io/dilekleriniz.html).
