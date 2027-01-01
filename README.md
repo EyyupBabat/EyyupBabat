@@ -9,7 +9,7 @@
 
 Masaüstü ve Android için program geliştiriyorum. Fikirden arayüze, koddan kurulum dosyasına kadar her aşamayla ilgileniyorum. Geliştirirken yapay zekâ araçlarını da etkin olarak kullanıyorum.
 
-[Web sitesi](https://dilersen.github.io) · [Dilersen GitHub'da](https://github.com/dilersen) · [Depolar](https://github.com/EyyupBabat?tab=repositories)
+[Web sitesi](https://dilersen.app) · [Dilersen GitHub'da](https://github.com/dilersen) · [Depolar](https://github.com/EyyupBabat?tab=repositories)
 
 ## Projeler
 
@@ -47,4 +47,4 @@ Masaüstü ve Android için program geliştiriyorum. Fikirden arayüze, koddan k
 
 ## İletişim
 
-Bir programla ilgili hata ve öneriler için: [MultiTool](https://github.com/EyyupBabat/MultiTool/issues), [Olay Anı](https://github.com/EyyupBabat/OlayAni/issues). Diğer konular için: [Dilekleriniz](https://dilersen.github.io/dilekleriniz.html).
+Bir programla ilgili hata ve öneriler için: [MultiTool](https://github.com/EyyupBabat/MultiTool/issues), [Olay Anı](https://github.com/EyyupBabat/OlayAni/issues). Diğer konular için: [Dilekleriniz](https://dilersen.app/dilekleriniz.html).
